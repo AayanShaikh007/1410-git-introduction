@@ -5,4 +5,6 @@ int main() {
     return 0;
 
     printf("this is the second edit for the second commit");
+
+    printf("changes for omega branch")
 }
